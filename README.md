@@ -51,4 +51,42 @@ Automated SSH brute force using generic default usernames (admin, user, test). N
 - When allowlisting SSH by IP range (CIDR), include every range I log in from, or I lock myself out. fail2ban handles repeat offenders.
 
 ## Screenshots
-(Add Linux and Splunk screenshots here)
+### Linux (Dec 5, 2026)
+
+**Q1 to Q3: counts, top IPs, top usernames**
+
+![Linux Q1 to Q3](<SOC -1112_ Q1 top IP User Q2.png>)
+
+**Q4 and Q5: accepted logins, password check, first and last seen**
+
+![Linux Q4 and Q5](<Soc-111 Q4 Q5 clean logins sshd first and last seen.png>)
+
+### Splunk (Dec 6, 2026)
+
+**Q1: invalid user count**
+
+![Splunk Q1](<report SOC -1112 Q1.png>)
+
+**Q2: top 5 attacking IPs**
+
+![Splunk Q2](<report Soc -1112 Q2 top 5 IP.png>)
+
+**Q3: top usernames**
+
+![Splunk Q3](<top usernames.png>)
+
+**Q4: accepted logins (my IPs redacted)**
+
+![Splunk Q4 accepted logins](<SOC -1112 accepted logins.png>)
+
+**Q4: SSH key fingerprint check**
+
+![Splunk Q4 key fingerprint](<SOC -112 Q4 key fingerprint check.png>)
+
+**Q4: no failed logins from my IP**
+
+![Splunk no failed logins](<no failed logins.png>)
+
+**Q5: first and last seen for 2.57.121.25**
+
+![Splunk Q5](<last seen and first.png>)
