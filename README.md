@@ -63,11 +63,12 @@ Automated SSH brute force using generic default usernames (admin, user, test). N
 
 **Q3: top usernames, all four log files**
 
-![Linux Q3](<Linux top user Q3 .png>)
+<img width="1866" height="1000" alt="Linux top user  Q3 " src="https://github.com/user-attachments/assets/cc353454-d69b-46ed-82e6-eb628d43625a" />
+
 
 **Attacker lookup: whois on 2.57.121.25**
 
-![whois 2.57.121.25](<SOC -1112_ who is 2.57.121.25.png>)
+<img width="1920" height="1080" alt="SOC -1112_ who is 2 57 121 25 " src="https://github.com/user-attachments/assets/952d5cb3-c842-4052-827d-4b63119f85e3" />
 
 ### Splunk (Dec 6, 2026)
 
