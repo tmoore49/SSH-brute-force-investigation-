@@ -20,7 +20,7 @@ I investigated an automated SSH brute force attack against my live Oracle Cloud 
 |---|---|---|
 | Invalid user attempts | 10,869 | 11,665 |
 | Top attacking IP | 198.84.85.45 (248, auth.log only) | 2.57.121.25 (544) |
-| Top username tried | admin (803, auth.log only) | admin (3,139) |
+| | Top username tried | admin (2,944) | admin (3,139) |
 | Successful attacker logins | 0 | 0 |
 | Top IP first / last seen | Dec 2, 20:17:53 to 20:20:12 UTC | Nov 10, 11:36 to Dec 6, 17:58 UTC |
 
